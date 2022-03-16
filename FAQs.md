@@ -9,5 +9,5 @@
 , probes activation validation failed
 ```
 __Workaround__
-1. find your libssl.so.1.1 path with `ldd $(which ssh) | fgrep ssl`
-2. replace `/lib/x86_64-linux-gnu/libssl.so.1.1` in `user/probe_ssldump.go` with your libssl.so.1.1 path
+1. find libssl.so.1.1 path with `ldd $(which ssh) | fgrep ssl`
+2. replace `/lib/x86_64-linux-gnu/libssl.so.1.1` in `user/probe_ssldump.go` with libssl.so.1.1 path
