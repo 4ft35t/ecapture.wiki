@@ -11,3 +11,11 @@
 __Workaround__
 1. find libssl.so.1.1 path with `ldd $(which ssh) | fgrep ssl`
 2. replace `/lib/x86_64-linux-gnu/libssl.so.1.1` in `user/probe_ssldump.go` with libssl.so.1.1 path
+
+
+### cannot resolve /bin/bash library call 'readline', consider providing the offset via options: not supported
+Linux distribution has different offset for bash.
+
+__Workaround__
+
+`rm user/probe_bash.go` to disable bash moudle.
